@@ -354,7 +354,7 @@ $storeTagline = $isTenantMode
             <?php if (isset($_SESSION['role']) && $_SESSION['role'] === 'client'): ?>
                 <a href="/client/" class="btn-portal">My Account</a>
             <?php else: ?>
-                <a href="/client/login.php" class="btn-portal">Sign In</a>
+                <a href="ecommerce_site/client/login.php" class="btn-portal">Sign In</a>
             <?php endif; ?>
         </nav>
     </header>
